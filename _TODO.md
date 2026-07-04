@@ -1,0 +1,3 @@
+* [ ] test if i still need to defer inside the 'visible' method of the Modulators class, because now i am deferring in the ModulatorsManager class.
+* [x] can i get rid of the persistent frequency in DirtyFM (where is it coming from)
+* [ ] it very well might be the case that SynthParamTarget doesn't need to know the "synth" that it is pointing to. This is really just for "nice" server organization. if it is causing more problems perhaps it should be eliminated.
